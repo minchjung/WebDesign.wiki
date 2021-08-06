@@ -31,3 +31,6 @@ tweets.forEach(function(tweet){ // how you use forEach ?? wasnt it to have the s
 ```js
 const arr = Array.from(nodeList)
 ``` 
+```js
+const arr = [...nodeList];
+```
