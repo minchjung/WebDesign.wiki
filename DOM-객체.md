@@ -18,6 +18,6 @@
 #### 📌 **Delete** the element 
 > theElement.`remove()`   ⬅️ delete the target element   
 > theElement.`removeChilde`(theElement.`firstChild`) ⭐ delete the target's first child     
-> theElement.`innerHTML`=""  ⬅️ delete the target and all of its child; 
-> ⭐ For the loop  ▶️  theElement.`children`.`length`
+> theElement.`innerHTML`=""  ⬅️ delete the target and all of its child   
+> ⭐ For the loop  ▶️  theElement.`children`.`length`  
 ***
