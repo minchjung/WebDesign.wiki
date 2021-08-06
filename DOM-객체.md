@@ -17,7 +17,7 @@
 
 #### 📌 **Delete** the element 
 > theElement.`remove()`   ⬅️ delete the target element   
-> theElement.`removeChilde`(theElement.`firstChild`) ⬅️ delete the target's first child     
+> theElement.`removeChilde`(theElement.`firstChild`) ⭐ delete the target's first child     
 > theElement.`innerHTML`=""  ⬅️ delete the target and all of its child; 
 
 ***
