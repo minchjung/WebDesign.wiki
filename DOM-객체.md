@@ -21,3 +21,10 @@
 > theElement.`innerHTML`=""  ⬅️ delete the target and all of its child   
 > ⭐ For the loop  ▶️  theElement.`children`.`length`  
 ***
+#### How you can use forEach in dumbest way 
+```js
+const tweets = document.querySelectorAll('.tweet')
+tweets.forEach(function(tweet){
+    tweet.remove();
+})
+```
