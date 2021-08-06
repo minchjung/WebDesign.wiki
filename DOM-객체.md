@@ -1,4 +1,4 @@
-#### 📌 **Create** **the element**  :al
+#### 📌 **Create** **the element** 
 >  `document`.`createElement`('div')   
 
 #### 📌 **Get** **the element** 
