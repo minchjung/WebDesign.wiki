@@ -15,6 +15,6 @@
 #### 📌 **Append** **to the tree** 
 > node_of_tree.`append`(the_element_to_add)   
 
-#### 📌 **Delete** ** the element** 
+#### 📌 **Delete** **the element** 
 > theElement.`remove()`   ⬅️ delete the target element   
 > theElement.`innerHTML`=""  ⬅️ delete the target and all of its child; 
