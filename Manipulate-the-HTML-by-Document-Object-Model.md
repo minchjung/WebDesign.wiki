@@ -40,3 +40,5 @@ tweets.forEach(function(tweet){ // how you use forEach ?? wasnt it to have the s
 #### 📌 ~~NodeList ⬅️ Array `JS`~~  No Way 
 #### 📌 Difference between DOM node and element [🔗 ](https://dmitripavlutin.com/dom-node-element/) 
 > Node on upper class in hierarchy DOM structure
+#### 📌 DOM to know !! 
+> 1. Document object(`DOM`) approaches to the root document(`HTML`)
