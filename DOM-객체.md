@@ -28,9 +28,11 @@ tweets.forEach(function(tweet){ // how you use forEach ?? wasnt it to have the s
 })
 ```
 #### 📌 NodeList ➡️ Array `JS` [🔗 ](https://attacomsian.com/blog/javascript-convert-nodelist-to-array)  
-```js
-const arr = Array.from(nodeList)
-``` 
-```js
-const arr = [...nodeList];
-```
+
+1.  ```js 
+     const arr = Array.from(nodeList)
+    ``` 
+2.  ```js
+    const arr = [...nodeList];
+    ```
+#### ~~📌 NodeList ⬅️ Array `JS`~~ 👉 No Way 
