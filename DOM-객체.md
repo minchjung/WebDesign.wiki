@@ -1,9 +1,20 @@
-`document.createElement('div')` // create element 
-const container = document.querySelector('#container'); // get element (specified #, . , tag)
+#### 📌 **Create** **the element**  
+>  `document`.`createElement`('div')   
 
-tweetDiv.textContent = 'you do nothing for this so far called education '// set text into the element
-container.append(tweetDiv) // append to tree 
-tweetDiv.classList.add('tweet'); // class add to the element 
+#### 📌 **Get** **the element** 
+>  `document`.`querySelector`('main')   
+>  (`tag`, `id`, `class`)    
 
-tweetDiv.remove(); // delete the target element 
-container.innerHTML=""; // delete the target and all of its child; 
+#### 📌 **Set** **the element** 
+> theElement.`textContent`='text!!'  
+
+#### 📌 **Set** **the attribute** 
+> theElement.`classList.add`('class_name')  
+> ⭐  `setAttribute`(attribute, name)   
+
+#### 📌 **Append** **to the tree** 
+> node_of_tree.`append`(the_element_to_add)   
+
+#### 📌 **Delete** ** the element** 
+> theElement.`remove()`   ⬅️ delete the target element   
+> theElement.`innerHTML`=""  ⬅️ delete the target and all of its child; 
