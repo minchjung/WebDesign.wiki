@@ -1,4 +1,4 @@
-'''js
+```js
 const tweetDiv = document.createElement('div'); // create element 
 const container = document.querySelector('#container'); // get element (specified #, . , tag)
 
@@ -8,4 +8,4 @@ tweetDiv.classList.add('tweet'); // class add to the element
 
 tweetDiv.remove(); // delete the target element 
 container.innerHTML=""; // delete the target and all of its child; 
-'''
+```
