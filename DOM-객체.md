@@ -20,7 +20,6 @@
 > theElement.`removeChilde`(theElement.`firstChild`) ⭐ delete the target's first child     
 > theElement.`innerHTML`=""  ⬅️ delete the target and all of its child   
 > ⭐ For the loop  ▶️  theElement.`children`.`length`  
-***
 #### for Each in dumbest way 
 ```js
 const tweets = document.querySelectorAll('.tweet')
@@ -28,3 +27,6 @@ tweets.forEach(function(tweet){ // how you use forEach ?? wasnt it to have the s
     tweet.remove();  // or was it clarify enough ?? very Ridiculous
 })
 ```
+#### 📌 NodeList ➡️ Array `JS` [🔗 ](https://attacomsian.com/blog/javascript-convert-nodelist-to-array)  
+const arr = `Array.from(NodeList)` 
+ 
