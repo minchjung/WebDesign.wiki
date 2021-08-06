@@ -24,7 +24,7 @@
 #### for Each in dumbest way 
 ```js
 const tweets = document.querySelectorAll('.tweet')
-tweets.forEach(function(tweet){ // how you use forEach ?? wasnt it to shorten code for the loop??  
+tweets.forEach(function(tweet){ // how you use forEach ?? wasnt it to have the shorten code??  
     tweet.remove();  // or was it clarify enough ?? very Ridiculous
 })
 ```
