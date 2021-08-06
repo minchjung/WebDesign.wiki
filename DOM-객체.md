@@ -1,20 +1,20 @@
-#### 📌 **Create** **the element** 
+#### 📌 **Create** the element 
 >  `document`.`createElement`('div')   
 
-#### 📌 **Get** **the element** 
+#### 📌 **Get** the element 
 >  `document`.`querySelector`('main')   
 >  (`tag`, `id`, `class`)    
 
-#### 📌 **Set** **the element** 
+#### 📌 **Set** the element 
 > theElement.`textContent`='text!!'  
 
-#### 📌 **Set** **the attribute** 
+#### 📌 **Set** the attribute 
 > theElement.`classList.add`('class_name')  
 > ⭐  `setAttribute`(attribute, name)   
 
-#### 📌 **Append** **to the tree** 
+#### 📌 **Append** to the tree 
 > node_of_tree.`append`(the_element_to_add)   
 
-#### 📌 **Delete** **the element** 
+#### 📌 **Delete** the element 
 > theElement.`remove()`   ⬅️ delete the target element   
 > theElement.`innerHTML`=""  ⬅️ delete the target and all of its child; 
