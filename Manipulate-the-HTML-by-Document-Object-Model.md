@@ -38,5 +38,5 @@ tweets.forEach(function(tweet){ // how you use forEach ?? wasnt it to have the s
     const arr = [...nodeList];
     ```
 #### 📌 ~~NodeList ⬅️ Array `JS`~~  No Way 
-#### Difference between DOM node and element [🔗 ](https://dmitripavlutin.com/dom-node-element/) 
+####📌 Difference between DOM node and element [🔗 ](https://dmitripavlutin.com/dom-node-element/) 
 Node on upper class in hierarchy DOM structure
