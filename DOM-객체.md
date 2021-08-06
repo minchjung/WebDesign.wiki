@@ -19,7 +19,8 @@
 > theElement.`remove()`   ⬅️ delete the target element   
 > theElement.`removeChilde`(theElement.`firstChild`) ⭐ delete the target's first child     
 > theElement.`innerHTML`=""  ⬅️ delete the target and all of its child   
-> ⭐ For the loop  ▶️  theElement.`children`.`length`  
+> ⭐ For the loop    
+    ▶️  theElement.`children`.`length`  
 #### for Each in dumbest way 
 ```js
 const tweets = document.querySelectorAll('.tweet')
