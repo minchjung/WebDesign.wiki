@@ -35,4 +35,4 @@ tweets.forEach(function(tweet){ // how you use forEach ?? wasnt it to have the s
 2.  ```js
     const arr = [...nodeList];
     ```
-#### ~~📌 NodeList ⬅️ Array `JS`~~ 👉 No Way 
+#### 📌 ~~NodeList ⬅️ Array `JS`~~ 👉 No Way 
