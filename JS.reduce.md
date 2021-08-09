@@ -13,13 +13,13 @@ function getLongestElement(arr) {
     return prev.length < cur.length ? cur : prev ;
   })
 }
-```js
+```
 `reduce((Callback), initialVal)`      
 `Callback(para1, para2, para3)`   
 `Callback`invoke recursive in that inner function, and    
  para1 is accumulated one like its origin parameter of the recursion  
 In the inner function return value is simply same as below    
 
-```
+```js
 return para1 = para1 Operate something with para2
 ```
