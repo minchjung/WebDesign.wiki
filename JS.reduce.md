@@ -13,7 +13,7 @@ function getLongestElement(arr) {
     return prev.length < cur.length ? cur : prev ;
   })
 }
-```
+```js
 `reduce((Callback), initialVal)`      
 `Callback(para1, para2, para3)`   
 `Callback`invoke recursive in that inner function, and    
