@@ -22,13 +22,7 @@
 > theElement.`innerHTML`=""  ⬅️ delete the target and all of its child   
 > ⭐ For the loop    
     ▶️  theElement.`children`.`length`  
-#### for Each in dumbest way 
-```js
-const tweets = document.querySelectorAll('.tweet')
-tweets.forEach(function(tweet){ // how you use forEach ?? wasnt it to have the shorten code??  
-    tweet.remove();  // or was it clarify enough ?? very Ridiculous
-})
-```
+
 #### 📌 NodeList ➡️ Array `JS` [🔗 ](https://attacomsian.com/blog/javascript-convert-nodelist-to-array)  
 
 1.  ```js 
@@ -44,3 +38,4 @@ tweets.forEach(function(tweet){ // how you use forEach ?? wasnt it to have the s
 > 1. **Document object**(`DOM`) approaches to the root document(`HTML`)  
 > 2. **Window object**(`BOM`) approaches to the Browser  
 > 3. `DOM` can manipulate the **HTML** and `JS` can manipulate the `DOM`  
+#### Cheat Sheet of Vanilla JS to Manipulate DOM [🔗](https://gist.github.com/thegitfather/9c9f1a927cd57df14a59c268f118ce86)
