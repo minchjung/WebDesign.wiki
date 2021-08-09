@@ -19,4 +19,7 @@ function getLongestElement(arr) {
 `Callback`invoke recursive in that inner function, and    
  para1 is accumulated one like its origin parameter of the recursion  
 In the inner function return value is simply same as below    
-return para1 = some operation with current value(para2) and accumulated one (para1)
+
+```
+return para1 = para1 Operate something with para2
+```
