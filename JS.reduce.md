@@ -1,6 +1,6 @@
 
 ```js
-function getLongestElement(arr) {
+function func(arr) {
   if(arr.length === 0) return ""
   let ans = arr.reduce( (acc, string) => {
     return acc[0] < string.length ? [ acc[0], acc[1] ] = [ string.length, string ] : acc;
@@ -9,7 +9,7 @@ function getLongestElement(arr) {
 }
 ```
 ```js
-function getLongestElement(arr) {
+function func(arr) {
   return arr.length === 0 ? "" : arr.reduce((prev, cur) => {
     return prev.length < cur.length ? cur : prev ;
   })
