@@ -15,4 +15,5 @@ function getLongestElement(arr) {
 }
 ```
 `reduce((Callback), initialVal)`    
-`Callback(para1, para2, para3)`  : `Callback` recursive invoke that para1 is accumulated one like its origin parameter of the recursion
+`Callback(para1, para2, para3)` 
+`Callback` recursive invoke that para1 is accumulated one like its origin parameter of the recursion
